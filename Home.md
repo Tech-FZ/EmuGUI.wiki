@@ -1,0 +1,1 @@
+Welcome to the EmuGUI wiki! - Willkommen im EmuGUI-Wiki! - Ласкаво просимо до вікі EmuGUI! - Bienvenue sur le wiki EmuGUI!
