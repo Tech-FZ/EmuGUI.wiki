@@ -10,7 +10,7 @@ Hold on! Is your computer compatible with EmuGUI? Let's check!
 
 | Requirement | Minimum | Recommended |
 | ----------- | ------- | ----------- |
-| OS | Windows 8.1 (64-bit) | Windows 10, Version 22H2 (64-bit) |
+| OS | Windows 10 (64-bit) | Windows 10, Version 22H2 (64-bit) |
 | Processor | Dual-core, @ 2.4 GHz | Quad-core, @ 3.2 GHz from 2011 or later |
 | RAM | 6 GB | 16 GB |
 | HDD | 2 GB at least | 20 GB |
