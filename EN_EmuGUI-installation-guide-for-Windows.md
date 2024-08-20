@@ -33,6 +33,7 @@ Please note that starting 11th November, 2025, the system requirements will be r
 | Additional notes | QEMU must be installed seperately | QEMU must be installed seperately |
 
 ¹ On Windows 11, you will need a Quad-Core at @ 3.2 GHz from 2011 or later.
+
 ² If you're using integrated graphics, you will need 12 GB of RAM.
 
 ## Install the programs
