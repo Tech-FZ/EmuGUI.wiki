@@ -121,7 +121,7 @@ Check if there are any costs involved in bringing your PC to your municipality's
 
 # Summary
 
-It is a long article, but I need to explain myself (and have a link to redirect you to from EmuGUI). The future exists and if I won't leave some older and weaker systems behind, I affect the experience on more modern and better systems negatively. If your computer doesn't fulfill the new requirements, you should look for ways to transist to "future-proof" equipment. I've taken my time to replace my old setup, so you should take your time to find your new setup as well. The time to start acting is now. Save some money, do some research and maybe run a Linux test VM on your computer while you still can. Just prepare your migration to "future-proof" hardware and then perform it.
+It is a long article, but I need to explain myself (and have a link to redirect you to from EmuGUI). The future exists and if I don't leave some older and weaker systems behind, I will affect the experience on more modern and better systems negatively. If your computer doesn't fulfill the new requirements, you should look for ways to transist to "future-proof" equipment. I've taken my time to replace my old setup, so you should take your time to find your new setup as well. The time to start acting is now. Save some money, do some research and maybe run a Linux test VM on your computer while you still can. Just prepare your migration to "future-proof" hardware and then perform it.
 
 # Contributors
 
