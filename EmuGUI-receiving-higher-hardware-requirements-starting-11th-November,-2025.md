@@ -6,7 +6,7 @@ The thing is, we have 2024 and I needed to get a new computer for several reason
 
 # System requirements comparison
 
-| Section | Old requirement | New requirement | What Nicolas is using (October 2024) |
+| Section | Old requirement | New requirement | What Nicolas uses (October 2024) |
 | ------- | --------------- | --------------- | --------------------- |
 | OS | Windows 10 or Server 2016 x64 or the latest version of your Linux distro | Windows 10 1607 or Server 2016 x64 or the latest version of your Linux distro | Windows 10 22H2 x64 (upgrading to Windows 11 24H2 soon) and openSUSE Tumbleweed x64 |
 | CPU | Intel Core 2 Duo E6600 or AMD Athlon 64 x2 4600+ | Intel Core i5-2400S, AMD Phenom X4 9850, Intel Core i5-2520M or AMD Athlon Gold 3150U¹ | Intel Core i5-6500 |
