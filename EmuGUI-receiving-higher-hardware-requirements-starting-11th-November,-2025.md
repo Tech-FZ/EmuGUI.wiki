@@ -9,14 +9,16 @@ The thing is, we have 2024 and I needed to get a new computer for several reason
 | Section | Old requirement | New requirement | What Nicolas is using (October 2024) |
 | ------- | --------------- | --------------- | --------------------- |
 | OS | Windows 10 or Server 2016 x64 or the latest version of your Linux distro | Windows 10 1607 or Server 2016 x64 or the latest version of your Linux distro | Windows 10 22H2 x64 (upgrading to Windows 11 24H2 soon) and openSUSE Tumbleweed x64 |
-| CPU | Intel Core 2 Duo E6600 or equivalent AMD | Intel Core i5-2400S, Intel Core i5-2520M or equivalent AMD | Intel Core i5-6500 |
+| CPU | Intel Core 2 Duo E6600 or AMD Athlon 64 x2 4600+ | Intel Core i5-2400S, AMD Phenom X4 9850, Intel Core i5-2520M or AMD Athlon Gold 3150U¹ | Intel Core i5-6500 |
 | RAM | 6 GB | 8 GB (12 GB if using integrated graphics) | 24 GB DDR4 (2133 MHz) |
-| Graphics | DirectX 10 or OpenGL 2.1 | DirectX 11 or OpenGL 3.3 | AMD Radeon R7 240 (may get replaced by an NVIDIA GeForce GTX 960 or better) |
-| HDD | 2 GB | 4 GB | 250 GB SATA SSD (Windows), 250 GB HDD (Linux, may get replaced by equivalent SATA SSD), 500 GB HDD |
-| UEFI | Not required unless OS says otherwise | Not required unless OS says otherwise | Supported, but disabled (will be enabled with the OS upgrades) |
+| Graphics | DirectX 10 or OpenGL 2.1 | DirectX 11 or OpenGL 3.3 | AMD Radeon R7 240 |
+| HDD | 2 GB | 4 GB | 250 GB SATA SSD (Windows), 250 GB SATA HDD (Linux), 500 GB SATA HDD |
+| UEFI | Not required unless OS says otherwise | Not required unless OS says otherwise | Supported, but disabled |
 | TPM | Not required unless OS says otherwise | Not required unless OS says otherwise | 2.0 |
 
 These are just template requirements, but they should get you ready for emulating Windows 98.
+
+¹ The AMD Athlon Gold 3150U is the closest AMD CPU which is equivalent to an Intel Core i5-2520M according to my research. If you do have an AMD CPU which has got only 2.5 GHz of base clock, but is equivalent to the Athlon Gold 3150U otherwise, you're not only fine, but also encouraged to update this site.
 
 # Why are the requirements so high?
 
