@@ -14,7 +14,7 @@ The thing is, we have 2024 and I needed to get a new computer for several reason
 | Graphics | DirectX 10 or OpenGL 2.1 | DirectX 11 or OpenGL 3.3 |
 | HDD | 2 GB | 4 GB |
 | UEFI | Not required unless OS says otherwise | Not required unless OS says otherwise |
-| TPM | Not required (TPM 1.2 on Windows 11) | TPM 1.2 |
+| TPM | Not required unless OS says otherwise | Not required unless OS says otherwise |
 
 These are just template requirements, but they should get you ready for emulating Windows 98.
 
