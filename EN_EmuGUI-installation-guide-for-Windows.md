@@ -28,8 +28,6 @@ Please note that starting 11th November, 2025, the system requirements will be r
 | RAM | 8 GB² DDR3 | 16 GB DDR4 |
 | HDD | 4 GB at least | 30 GB at least on an SSD |
 | Graphics | DirectX 11 or OpenGL 3.3 | DirectX 12 or OpenGL 4.3 |
-| TPM | 1.2 | 2.0 |
-| UEFI | Only required for Windows 11 | With Secure Boot recommended |
 | Additional notes | QEMU must be installed seperately | QEMU must be installed seperately |
 
 ¹ On Windows 11, you will need a CPU from 2011 or later.
