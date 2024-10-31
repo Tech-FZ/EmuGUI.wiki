@@ -22,8 +22,6 @@ Please note that starting 11th November, 2025, the system requirements will be r
 | RAM | 8 GB² DDR3 | 16 GB DDR4 |
 | HDD | 4 GB at least | 30 GB at least on an SSD |
 | Graphics | OpenGL 3.3 | OpenGL 4.3 |
-| TPM | 1.2 | 2.0 |
-| UEFI | Only required if your Linux distro doesn't support legacy BIOS | Recommended |
 | Additional notes | QEMU must be installed seperately | QEMU must be installed seperately |
 
 ² If you're using integrated graphics, you will need 12 GB of RAM.
