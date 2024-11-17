@@ -6,14 +6,14 @@ The thing is, we have 2024 and I needed to get a new computer for several reason
 
 # System requirements comparison
 
-| Section | Old requirement | New requirement | What Nicolas uses (October 2024) |
+| Section | Old requirement | New requirement | What Nicolas uses (November 2024) |
 | ------- | --------------- | --------------- | --------------------- |
-| OS | Windows 10 or Server 2016 x64 or the latest version of your Linux distro | Windows 10 1607 or Server 2016 x64 or the latest version of your Linux distro | Windows 10 22H2 x64 (upgrading to Windows 11 24H2 soon) and openSUSE Tumbleweed x64 |
+| OS | Windows 10 or Server 2016 x64 or the latest version of your Linux distro | Windows 10 1607 or Server 2016 x64 or the latest version of your Linux distro | Windows 11 24H2 x64 and openSUSE Tumbleweed x64 |
 | CPU | Intel Core 2 Duo E6600 or AMD Athlon 64 x2 4600+ | Intel Core i5-2400S, AMD Phenom X4 9850, Intel Core i5-2520M or AMD Athlon Gold 3150U¹ | Intel Core i5-6500 |
 | RAM | 6 GB | 8 GB (12 GB if using integrated graphics) | 24 GB DDR4 (2133 MHz) |
 | Graphics | DirectX 10 or OpenGL 2.1 | DirectX 11 or OpenGL 3.3 | AMD Radeon R7 240 (4 GB) |
-| HDD | 2 GB | 4 GB | 250 GB SATA SSD (Windows), 250 GB SATA HDD (Linux), 500 GB SATA HDD |
-| UEFI | Not required unless OS says otherwise | Not required unless OS says otherwise | Supported, but disabled |
+| HDD | 2 GB | 4 GB | 250 GB SATA SSD (Windows), 250 GB SATA SSD (Linux), 500 GB SATA HDD |
+| UEFI | Not required unless OS says otherwise | Not required unless OS says otherwise | Enabled without Secure Boot |
 | TPM | Not required unless OS says otherwise | Not required unless OS says otherwise | 2.0 |
 
 These are just template requirements, but they should get you ready for emulating Windows 98.
