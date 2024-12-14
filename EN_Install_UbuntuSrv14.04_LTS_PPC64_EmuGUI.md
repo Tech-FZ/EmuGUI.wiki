@@ -6,7 +6,7 @@ Ubuntu 14.04 is an LTS release made and released by Canonical in April 2014. Its
 
 - In testing, the operating system was bricked by applying updates. Please, don't update this system under any circumstances.
 - For this architecture, Ubuntu Server is the only variant of Ubuntu to be available, but it only comes with a terminal. You might be able to install a desktop environment, however, this has not been tested and assuming that you get it working, even Xfce would be very slow unless you can use KVM on real PowerPC64 hardware.
-- The BIOS will recognize your keyboard as the US one, which is not changable by Ubuntu.
+- You will need to apply the same keyboard layout on the BIOS and on Ubuntu.
 
 ## What the system is gonna look like
 
@@ -19,6 +19,13 @@ Ubuntu 14.04 is an LTS release made and released by Canonical in April 2014. Its
 - You will need QEMU and EmuGUI to follow this tutorial. An installation tutorial for Windows is [here](https://codeberg.org/lucien-rowan/EmuGUI/wiki/Install-EmuGUI-on-Windows). For Linux hosts, a tutorial will follow.
 - You also need the ISO file for [Ubuntu Server 14.04 LTS on PowerPC64 little-endian](https://old-releases.ubuntu.com/releases/trusty/).
 - You are going to need a few hours, depending on your machine.
+
+### Host system requirements
+
+| Component | Minimum | Recommended | Tested on (according to memories) |
+| CPU | Dual-Core @2.4 GHz | Quad-Core @3.2 GHz | Dual-Core @3 GHz |
+| RAM | 6 GB | 16 GB DDR3 | 12 GB DDR3 |
+| Hard drive space | 20 GB free space | 40 GB free space | don't know anymore, but it was on a hard drive |
 
 ## Create the virtual machine
 
