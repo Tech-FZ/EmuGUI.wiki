@@ -23,6 +23,7 @@ Ubuntu 14.04 is an LTS release made and released by Canonical in April 2014. Its
 ### Host system requirements
 
 | Component | Minimum | Recommended | Tested on (according to memories) |
+| --- | -------------- | ---------- | ----------
 | CPU | Dual-Core @2.4 GHz | Quad-Core @3.2 GHz | Dual-Core @3 GHz |
 | RAM | 6 GB | 16 GB DDR3 | 12 GB DDR3 |
 | Hard drive space | 20 GB free space | 40 GB free space | don't know anymore, but it was on a hard drive |
