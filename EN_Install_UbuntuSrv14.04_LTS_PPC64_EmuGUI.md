@@ -4,6 +4,10 @@ Ubuntu 14.04 is an LTS release made and released by Canonical in April 2014. Its
 
 ## Notes
 
+### WARNING
+
+This tutorial doesn't work anymore. Investigations are ongoing.
+
 - In testing, the operating system was bricked by applying updates. Please, don't update this system under any circumstances.
 - For this architecture, Ubuntu Server is the only variant of Ubuntu to be available, but it only comes with a terminal. You might be able to install a desktop environment, however, this has not been tested and assuming that you get it working, even Xfce would be very slow unless you can use KVM on real PowerPC64 hardware.
 - You will need to apply the same keyboard layout on the BIOS and on Ubuntu.
